@@ -1,0 +1,4 @@
+# Ignores all the files and folders mentioned here.
+# Which must not be tracked by Git.
+
+.env

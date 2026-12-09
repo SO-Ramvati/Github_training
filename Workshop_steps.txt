@@ -1,0 +1,9 @@
+1) Create a folder "Git_training"
+2) git init #used to initialize repository
+3) git status #the files/folders that are recognized by git
+4) Create a file "tasks.md" and add it to repository using git add <file_name>
+5) git comm -m "Add initial task list" # adds a commit msg to the file/folder that we are commiting
+6) git log --oneline #gives the log info
+7) git diff #shows the difference in the file
+8) .gitignore
+9) instead of git add <file_name> we can use git add .
